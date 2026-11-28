@@ -1,0 +1,36 @@
+{
+  "canonical_repository": "https://github.com/AceDataCloud/AceDataCloudMediaHermes",
+  "canonical_commit": "ff678464d7ae4151b09c1dd36d47537afe33c250",
+  "generator": "scripts/export_service.py",
+  "service": "luma",
+  "consumer_repository": "https://github.com/AceDataCloud/LumaHermes",
+  "canonical_contract": "services/luma.json",
+  "identity_map": {
+    "tool_prefix": [
+      "acedatacloud_luma",
+      "acedatacloud_single_luma"
+    ],
+    "toolset": [
+      "acedatacloud-luma",
+      "acedatacloud-single-luma"
+    ],
+    "native_image_provider": null
+  },
+  "transport_sha256": "f75e6955d8d90d1ae80ff4dea233c69b9cca62bea9814c543dfaea938dde537b",
+  "canonical_operation_sha256": "d0ea84e5f50a9db5e3c32c3b82792997c2991fa2d76e69a4a4c1890b04b844b2",
+  "generated_files": {
+    "__init__.py": "befe7ccc20f9dc0cd05d3c62fe25f036ab59371a82de41ef4edbc581af803aa5",
+    "client.py": "f75e6955d8d90d1ae80ff4dea233c69b9cca62bea9814c543dfaea938dde537b",
+    "image_provider.py": "183dc1f72fa1905364466aa30da14d82c074d3484ee6a6a6a5b739a62342490c",
+    "services/luma.json": "3da2cc50cab898e578879042acd83228b31ea90b21bccddc4f656df1c08e0ac7",
+    "plugin.yaml": "6f5c4d95067216d52387068c98a1c3efbf5485b20721157d23db62809c01748b",
+    "tests/test_contracts.py": "cfea22976154a3237ce2434c6d776c7545eb70b3a64c5317afe3e2b5c9699969",
+    "tests/test_registration.py": "d9388cae1cf0f9f643d164766a4943c9c631d14d0db4377f7ad9921868d6f6bc",
+    "tests/test_source_profile.py": "1e71f074b84924f5c56611e68cbc20edc002e1fc2c01142a29e05c0d8451a53a",
+    "scripts/check_runtime.py": "c8b416ffa841a38421ab7b7d8571b304280376acec4785262721b4b971148329",
+    "LICENSE": "72d30730d068e067be58878959bac2450f5a05f2b2e3c365cdc13a0181635c3c",
+    ".github/workflows/validate.yml": "c7ff7575dcaa35f74591c3ef15b732dd60cf9ac678d4c4acfc777ea5154f5211",
+    "README.md": "c8e79c99d80ea6210746132105f770c61dba9312dffa71516702b4812c549bd8",
+    "readme/README_zh_Hans.md": "c356e398794d8455b42616bc62e7c9eda1e6014a838bdd7a137a6b027d11412c"
+  }
+}
